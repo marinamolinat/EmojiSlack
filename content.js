@@ -15,6 +15,7 @@ z-index: 999;
 top: 50%;
   left: 50%;
   background-color: blue;
+border-style: solid;
 
 
 
@@ -30,7 +31,7 @@ document.addEventListener("input", (e) => {
   if (c.endsWith(":"))
 
   {
-    console.log("PURRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR")
+    
     document.body.appendChild(modal);
     modalOpen = true
 
